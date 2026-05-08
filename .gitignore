@@ -1,0 +1,8 @@
+// ignore enviroment variables
+.env
+
+// ignore python bytecode
+*.pyc
+
+//ignore log files
+*.log
